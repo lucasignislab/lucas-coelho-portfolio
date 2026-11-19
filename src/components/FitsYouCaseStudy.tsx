@@ -139,7 +139,7 @@ export function FitsYouCaseStudy() {
 						<div className="fits-case-hero-copy">
 							<div className="fits-reveal-mask">
 								<p className="fits-case-eyebrow fits-hero-reveal">
-									{en ? "Website design · UX/UI · 2024" : "Case de Web Design · UX/UI · 2024"}
+									{en ? "Website design · UX/UI · 2026" : "Case de Web Design · UX/UI · 2026"}
 								</p>
 							</div>
 							<h1>
@@ -454,7 +454,7 @@ export function FitsYouCaseStudy() {
 
 			<footer className="fits-case-footer">
 								<span>Lucas Coelho · Digital Designer</span>
-				<span>Fits You / 2024</span>
+				<span>Fits You / 2026</span>
 			</footer>
 		</div>
 	);

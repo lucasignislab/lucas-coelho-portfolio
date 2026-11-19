@@ -93,7 +93,7 @@ export function PogneCaseStudy() {
 			<main>
 				<section className="pogne-case-hero">
 					<div className="pogne-case-hero-copy">
-						<p className="pogne-case-eyebrow">{en ? "Conversion landing page · 2024" : "Case de Landing Page de Conversão · 2024"}</p>
+						<p className="pogne-case-eyebrow">{en ? "Conversion landing page · 2026" : "Case de Landing Page de Conversão · 2026"}</p>
 						<h1>
 							<span className="pogne-reveal-mask"><strong className="pogne-hero-line">Pogne</strong></span>
 							<span className="pogne-reveal-mask"><em className="pogne-hero-line">{en ? "× RA Ads · Conversion landing page" : "× RA Ads · Landing Page de Conversão"}</em></span>
@@ -225,7 +225,7 @@ export function PogneCaseStudy() {
 				</section>
 			</main>
 
-			<footer className="pogne-case-footer"><span>Lucas Coelho · Digital Designer</span><span>Pogne × Ratoeira Ads / 2024</span></footer>
+			<footer className="pogne-case-footer"><span>Lucas Coelho · Digital Designer</span><span>Pogne × Ratoeira Ads / 2026</span></footer>
 		</div>
 	);
 }

@@ -300,7 +300,7 @@ export const seoPages: Record<string, SeoPage> = {
 			"Site institucional para um studio de cross training e Pilates em Barão Geraldo, Campinas.",
 			"/projetos/fits-you",
 			"/lovable-uploads/fitsyou.webp",
-			"2024",
+			"2026",
 			["Web design", "UX/UI", "Site institucional", "Campinas"]
 		),
 	},
@@ -319,7 +319,7 @@ export const seoPages: Record<string, SeoPage> = {
 			"Web design e UX/UI para um ecossistema de tracking server-side, proteção antifraude e landing pages.",
 			"/projetos/ratoeira-hub",
 			"/lovable-uploads/ratoeirahub.webp",
-			"2024",
+			"2026",
 			["Web design", "UX/UI", "Adtech", "Site institucional"]
 		),
 	},
@@ -338,7 +338,7 @@ export const seoPages: Record<string, SeoPage> = {
 			"Landing page de campanha com narrativa direta e foco em conversão para a parceria entre Método PNG e Ratoeira Ads.",
 			"/projetos/pogne",
 			"/lovable-uploads/pogne.webp",
-			"2024",
+			"2026",
 			["Conversion design", "Landing page", "Web design", "UX/UI"]
 		),
 	},

@@ -123,7 +123,7 @@ export function RatoeiraHubCaseStudy() {
 				<section className="hub-case-hero">
 					<div className="hub-case-hero-copy">
 						<div className="hub-reveal-mask">
-						<p className="hub-case-eyebrow hub-hero-reveal">{en ? "Website design · Adtech · 2024" : "Case de Web Design · Adtech · 2024"}</p>
+						<p className="hub-case-eyebrow hub-hero-reveal">{en ? "Website design · Adtech · 2026" : "Case de Web Design · Adtech · 2026"}</p>
 						</div>
 						<h1>
 							<span className="hub-reveal-mask"><strong className="hub-hero-reveal">Ratoeira</strong></span>
@@ -180,7 +180,7 @@ export function RatoeiraHubCaseStudy() {
 						{
 							label: en ? "Deliverable and evidence" : "Entrega e evidência",
 							value:
-								en ? "Published website featuring three products, a dashboard demonstration, and more than 70 integrations presented on the site. This case does not include acquisition or conversion metrics." : "Site publicado com três produtos, demonstração do dashboard e mais de 70 integrações comunicadas. O case não inclui métricas de aquisição ou conversão.",
+								en ? "Published website featuring three products, a dashboard demonstration, and more than 70 integrations. According to the company's paid traffic manager, the new site received 40% more visits than the previous website." : "Site publicado com três produtos, demonstração do dashboard e mais de 70 integrações. Segundo o gestor de tráfego pago da empresa, o novo site recebeu 40% mais visitas que o site anterior.",
 						},
 						{
 							label: en ? "Project scope" : "Escopo declarado",
@@ -289,7 +289,7 @@ export function RatoeiraHubCaseStudy() {
 				</section>
 			</main>
 
-			<footer className="hub-case-footer"><span>Lucas Coelho · Digital Designer</span><span>Ratoeira Hub / 2024</span></footer>
+			<footer className="hub-case-footer"><span>Lucas Coelho · Digital Designer</span><span>Ratoeira Hub / 2026</span></footer>
 		</div>
 	);
 }
