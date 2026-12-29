@@ -45,7 +45,7 @@ Lucas aproxima estratégia, organização da mensagem, identidade, interface e d
 - Produtos digitais e interfaces UX/UI.
 - Design systems.
 - Desenvolvimento de experiências digitais.
-- Cases internos disponíveis nas rotas do Aero Project Manager, Fits You Studio, Pogne · Ratoeira Ads e Hub Ratoeira.
+- Cases internos disponíveis nas rotas do Aero Project Manager, Fits You Studio e Pogne · Ratoeira Ads.
 - Formulário de contato hospedado pelo Netlify, com campos para tipo de projeto e faixa de investimento.
 - O site é uma aplicação React com TypeScript e Vite.
 - A experiência usa animações e interações, mas deve continuar funcional para pessoas que preferem movimento reduzido.
@@ -62,11 +62,10 @@ Lucas aproxima estratégia, organização da mensagem, identidade, interface e d
 
 ## Evidence on Hand
 
-- Quatro cases publicados no projeto:
+- Três cases publicados no projeto:
   - Aero Project Manager: `src/components/AeroCaseStudy.tsx`
   - Fits You Studio: `src/components/FitsYouCaseStudy.tsx`
   - Pogne · Ratoeira Ads: `src/components/PogneCaseStudy.tsx`
-  - Hub Ratoeira: `src/components/RatoeiraHubCaseStudy.tsx`
 - Projetos, descrições, anos e links externos registrados em `src/data/projects.ts`.
 - Retrato profissional e imagens dos projetos disponíveis em `public/`.
 - Perfis profissionais no LinkedIn, Behance e GitHub registrados em `src/data/site.ts`.

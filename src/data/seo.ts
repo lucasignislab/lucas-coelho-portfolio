@@ -304,25 +304,6 @@ export const seoPages: Record<string, SeoPage> = {
 			["Web design", "UX/UI", "Site institucional", "Campinas"]
 		),
 	},
-	"/projetos/ratoeira-hub": {
-		path: "/projetos/ratoeira-hub",
-		title: "Web design e UX/UI para adtech | Ratoeira Hub",
-		description:
-			"Case de design, desenvolvimento e publicação do site do Ratoeira Hub: tracking server-side, proteção antifraude, landing pages e integrações.",
-		image: "/lovable-uploads/ratoeirahub.webp",
-		imageAlt: "Interface do site Ratoeira Hub",
-		imageWidth: 2832,
-		imageHeight: 1408,
-		ogType: "article",
-		schema: caseSchema(
-			"Web design e UX/UI para adtech | Ratoeira Hub",
-			"Web design e UX/UI para um ecossistema de tracking server-side, proteção antifraude e landing pages.",
-			"/projetos/ratoeira-hub",
-			"/lovable-uploads/ratoeirahub.webp",
-			"2026",
-			["Web design", "UX/UI", "Adtech", "Site institucional"]
-		),
-	},
 	"/projetos/pogne": {
 		path: "/projetos/pogne",
 		title: "Landing page para Google Ads | Pogne × Ratoeira Ads",

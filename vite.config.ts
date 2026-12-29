@@ -17,7 +17,6 @@ import { localizePath } from "./src/i18n/locale";
 const englishCaseSeo: Record<string, { title: string; description: string }> = {
 	"/projetos/aero": { title: "Aero — Product design for project management SaaS", description: "An independent product design case study covering a keyboard-first project management product, its interface, and design system." },
 	"/projetos/fits-you": { title: "Fits You Studio — Website design and development", description: "Website design, UX/UI, development, and launch for a cross-training and Pilates studio in Campinas, Brazil." },
-	"/projetos/ratoeira-hub": { title: "Ratoeira Hub — Website design for an adtech ecosystem", description: "A website design case study connecting server-side tracking, fraud protection, and landing pages in one product ecosystem." },
 	"/projetos/pogne": { title: "Pogne × Ratoeira Ads — Conversion landing page", description: "A partnership landing page case study focused on offer clarity, message hierarchy, UX/UI, and funnel structure." },
 };
 

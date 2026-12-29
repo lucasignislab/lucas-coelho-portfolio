@@ -195,6 +195,8 @@ export function BlogArticle({ slug }: { slug: string }) {
 	const previous = sorted[currentIndex + 1];
 	const next = sorted[currentIndex - 1];
 	const isFeedbackArticle = article.slug === "feedback-vago-criterio-decisao";
+	const isWebsiteServiceArticle = ["como-criar-pagina-de-vendas", "quanto-custa-criar-um-site"].includes(article.slug);
+	const isSalesPageArticle = article.slug === "como-criar-pagina-de-vendas";
 
 	return (
 		<div className="blog-page">
@@ -250,24 +252,34 @@ export function BlogArticle({ slug }: { slug: string }) {
 						<div className="blog-article-cta">
 							<p className="eyebrow">{en ? "Next step" : "Próximo passo"}</p>
 							<h2>
-								{en ? "Does your project need a clearer design system or decision-making process?" : isFeedbackArticle
+								{isWebsiteServiceArticle
+									? en
+										? isSalesPageArticle ? "Need a sales page designed and built for your offer?" : "Need a website that fits your goals and budget?"
+										: isSalesPageArticle ? "Precisa de uma página de vendas criada para a sua oferta?" : "Precisa de um site adequado aos seus objetivos e orçamento?"
+									: en ? "Does your project need a clearer design system or decision-making process?" : isFeedbackArticle
 									? "Seu produto também acumula decisões difíceis?"
 									: "Tem um produto que precisa de um sistema assim?"}
 							</h2>
 							<p>
-								{en ? "I can help turn product needs into clear criteria, reusable interface patterns, and decisions your team can explain." : isFeedbackArticle
+								{isWebsiteServiceArticle
+									? en
+										? "I can take your website or landing page from design through front-end development and launch, with the scope and next steps agreed upfront."
+										: "Posso cuidar do design, desenvolvimento front-end e publicação do seu site ou landing page, com escopo e próximos passos definidos desde o início."
+									: en ? "I can help turn product needs into clear criteria, reusable interface patterns, and decisions your team can explain." : isFeedbackArticle
 									? "Posso ajudar a transformar dúvidas de uso em critérios claros e decisões que a equipe consegue explicar."
 									: "Posso ajudar a estruturar princípios, tokens e componentes — e acompanhar a implementação até o produto respirar sozinho."}
 							</p>
 							<div className="blog-article-cta-actions">
 								<a
-									href={`mailto:${contactEmail}?subject=${encodeURIComponent(en ? (isFeedbackArticle ? "Let's discuss a design decision" : "Let's discuss a design system") : isFeedbackArticle ? "Quero conversar sobre uma decisão de design" : "Quero conversar sobre um design system")}`}
+									href={`mailto:${contactEmail}?subject=${encodeURIComponent(isWebsiteServiceArticle
+										? en ? isSalesPageArticle ? "Let's discuss a sales page" : "Let's discuss a website project" : isSalesPageArticle ? "Quero conversar sobre uma página de vendas" : "Quero conversar sobre um site"
+										: en ? isFeedbackArticle ? "Let's discuss a design decision" : "Let's discuss a design system" : isFeedbackArticle ? "Quero conversar sobre uma decisão de design" : "Quero conversar sobre um design system")}`}
 									className="btn-primary"
 								>
-									{en ? "Discuss a project" : "Conversar sobre um projeto"} <span aria-hidden="true">→</span>
+									{isWebsiteServiceArticle ? en ? "Discuss your website" : "Conversar sobre meu site" : en ? "Discuss a project" : "Conversar sobre um projeto"} <span aria-hidden="true">→</span>
 								</a>
-								<a href={localizePath("/projetos/aero/", locale)} className="btn-ghost">
-									{en ? "View the Aero case study" : "Ver o case do Aero"}
+								<a href={localizePath(isWebsiteServiceArticle ? "/servicos/sites-landing-pages/" : "/projetos/aero/", locale)} className="btn-ghost">
+									{isWebsiteServiceArticle ? en ? "Explore website services" : "Conhecer o serviço" : en ? "View the Aero case study" : "Ver o case do Aero"}
 								</a>
 							</div>
 						</div>

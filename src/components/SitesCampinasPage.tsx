@@ -91,12 +91,6 @@ const proofProjects = [
 		href: "/projetos/fits-you/",
 	},
 	{
-		name: "Hub Ratoeira",
-		description:
-			"Site institucional e landing pages para um ecossistema de tracking server-side e proteção antifraude.",
-		href: "/projetos/ratoeira-hub/",
-	},
-	{
 		name: "Pogne · Ratoeira Ads",
 		description:
 			"Landing page de campanha para Google Ads, com narrativa direta e foco total em conversão.",
@@ -126,7 +120,6 @@ const englishBenefits = [
 
 const englishProjectDescriptions = [
 	"Business website for a cross-training and Pilates studio in Barão Geraldo, Campinas.",
-	"Business website and landing pages for a server-side tracking and fraud-protection ecosystem.",
 	"Google Ads campaign landing page, built around a direct narrative and a clear conversion path.",
 	"Product design and interface for a project management SaaS, from design system to implementation.",
 ];

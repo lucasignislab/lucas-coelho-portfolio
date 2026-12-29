@@ -454,12 +454,7 @@ export const englishArticles: Record<string, Article> = {
       {
         "type": "paragraph",
         "content": [
-          "If you want to see how this materializes in a digital product project, the",
-          {
-            "text": "Ratoeira Hub case",
-            "href": "/projetos/ratoeira-hub/"
-          },
-          "shows how I designed pages and conversion flows for an audience that lives on ads and measures everything in cents per click. And the",
+          "The",
           {
             "text": "Aero case",
             "href": "/projetos/aero/"
@@ -2590,12 +2585,7 @@ export const englishArticles: Record<string, Article> = {
       {
         "type": "paragraph",
         "content": [
-          "I got to know this problem up close by designing the",
-          {
-            "text": "Ratoeira Hub",
-            "href": "/projetos/ratoeira-hub/"
-          },
-          ", a server-side tracking, anti-fraud and landing page platform for affiliates and paid traffic advertisers. I took care of the product and website experience, and for that I spent months immersed in the daily lives of those who make a living running campaigns on Google Ads, Meta Ads, Taboola and NewsBreak. This article is the guide I would give to any affiliate who still runs only with pixels: why the pixel died, what real server-side tracking is (without the jargon), how double sending and enriched data recover lost conversions, how the anatomy of a click tracked from ad to commission works, why anti-fraud pays for itself and how all of this was architected into a real product that today serves more than 2,600 advertisers."
+          "I got to know this problem up close by designing the Ratoeira Hub, a server-side tracking, anti-fraud and landing page platform for affiliates and paid traffic advertisers. I took care of the product and website experience, and for that I spent months immersed in the daily lives of those who make a living running campaigns on Google Ads, Meta Ads, Taboola and NewsBreak. This article is the guide I would give to any affiliate who still runs only with pixels: why the pixel died, what real server-side tracking is (without the jargon), how double sending and enriched data recover lost conversions, how the anatomy of a click tracked from ad to commission works, why anti-fraud pays for itself and how all of this was architected into a real product that today serves more than 2,600 advertisers."
         ]
       },
       {
@@ -2908,12 +2898,7 @@ export const englishArticles: Record<string, Article> = {
             "text": "over 2,600 advertisers using the platform and over $81 million tracked",
             "href": "https://ratoeiraads.com.br/"
           },
-          ". Designing a product for this audience taught me something that I carry into every project: paid traffic users don't want a pretty dashboard, they want a quick response with reliable numbers. Every interface decision, from table density to conversion event highlighting, was made in favor of reading speed. If you want to see how this materialized, the",
-          {
-            "text": "complete Ratoeira Hub case",
-            "href": "/projetos/ratoeira-hub/"
-          },
-          "it's in my portfolio, with the screens and the experience decisions behind them."
+          ". Designing a product for this audience taught me something that I carry into every project: paid traffic users don't want a pretty dashboard, they want a quick response with reliable numbers. Every interface decision, from table density to conversion event highlighting, was made in favor of reading speed."
         ]
       },
       {
@@ -3033,12 +3018,7 @@ export const englishArticles: Record<string, Article> = {
       {
         "type": "paragraph",
         "content": [
-          "If you want to see how this architecture becomes a real product, this is the way to go.",
-          {
-            "text": "Ratoeira Hub case",
-            "href": "/projetos/ratoeira-hub/"
-          },
-          "here in the portfolio: the dashboard of pages, visitors, devices and events, Flash Pages, anti-fraud with IP blocking and the design decisions behind it all. And if your operation is losing conversions to the pixel today, find out what",
+          "If your operation is losing conversions to the pixel today, find out what",
           {
             "text": "Ratoeira Hub",
             "href": "https://ratoeiraadsoficial.com.br"

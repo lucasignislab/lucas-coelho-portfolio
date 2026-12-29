@@ -642,9 +642,7 @@ export const articles: Article[] = [
 			{
 				type: "paragraph",
 				content: [
-					"Eu conheci esse problema de perto projetando o ",
-					{ text: "Ratoeira Hub", href: "/projetos/ratoeira-hub/" },
-					", uma plataforma de tracking server-side, antifraude e landing pages para afiliados e anunciantes de tráfego pago. Eu cuidei da experiência do produto e do site, e para isso passei meses mergulhado no dia a dia de quem vive de rodar campanha no Google Ads, Meta Ads, Taboola e NewsBreak. Este artigo é o guia que eu daria para qualquer afiliado que ainda roda só com pixel: por que o pixel morreu, o que é tracking server-side de verdade (sem jargão), como o envio duplo e o dado enriquecido recuperam conversões perdidas, como funciona a anatomia de um clique rastreado do anúncio à comissão, por que o antifraude se paga sozinho e como tudo isso foi arquitetado num produto real que hoje atende mais de 2.600 anunciantes.",
+					"Eu conheci esse problema de perto projetando o Ratoeira Hub, uma plataforma de tracking server-side, antifraude e landing pages para afiliados e anunciantes de tráfego pago. Eu cuidei da experiência do produto e do site, e para isso passei meses mergulhado no dia a dia de quem vive de rodar campanha no Google Ads, Meta Ads, Taboola e NewsBreak. Este artigo é o guia que eu daria para qualquer afiliado que ainda roda só com pixel: por que o pixel morreu, o que é tracking server-side de verdade (sem jargão), como o envio duplo e o dado enriquecido recuperam conversões perdidas, como funciona a anatomia de um clique rastreado do anúncio à comissão, por que o antifraude se paga sozinho e como tudo isso foi arquitetado num produto real que hoje atende mais de 2.600 anunciantes.",
 				],
 			},
 			{ type: "heading", level: 2, text: "Por que o pixel morreu para afiliados?" },
@@ -897,9 +895,7 @@ export const articles: Article[] = [
 				content: [
 					"Os números do ecossistema dão a escala da coisa: ",
 					{ text: "mais de 2.600 anunciantes usando a plataforma e mais de US$ 81 milhões rastreados", href: "https://ratoeiraads.com.br/" },
-					". Projetar produto para esse público me ensinou uma coisa que carrego para todo projeto: usuário de tráfego pago não quer dashboard bonito, quer resposta rápida com número confiável. Toda decisão de interface, da densidade da tabela ao destaque do evento de conversão, foi tomada a favor da velocidade de leitura. Se quiser ver como isso se materializou, o ",
-					{ text: "case completo do Ratoeira Hub", href: "/projetos/ratoeira-hub/" },
-					" está no meu portfólio, com as telas e as decisões de experiência por trás delas.",
+					". Projetar produto para esse público me ensinou uma coisa que carrego para todo projeto: usuário de tráfego pago não quer dashboard bonito, quer resposta rápida com número confiável. Toda decisão de interface, da densidade da tabela ao destaque do evento de conversão, foi tomada a favor da velocidade de leitura.",
 				],
 			},
 			{
@@ -1001,9 +997,7 @@ export const articles: Article[] = [
 			{
 				type: "paragraph",
 				content: [
-					"Se você quer ver como essa arquitetura vira produto de verdade, o caminho é o ",
-					{ text: "case do Ratoeira Hub", href: "/projetos/ratoeira-hub/" },
-					" aqui no portfólio: o dashboard de páginas, visitantes, dispositivos e eventos, as Flash Pages, o antifraude com bloqueio de IP e as decisões de design por trás de tudo. E se a sua operação está perdendo conversões para o pixel hoje, conheça o ",
+					"Se a sua operação está perdendo conversões para o pixel hoje, conheça o ",
 					{ text: "Ratoeira Hub", href: "https://ratoeiraadsoficial.com.br" },
 					" em funcionamento: tracking, antifraude e páginas integrados desde o primeiro clique, com ",
 					{ text: "praticamente 100% das conversões rastreadas", href: "https://ratoeiraads.com.br/" },

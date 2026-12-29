@@ -11,7 +11,6 @@ export function SelectedWork() {
 		aero: { type: t.projectAeroType, subtitle: "Branding — UI — Art Direction", description: t.projectAeroDescription },
 		fitsyou: { type: t.projectFitsType, subtitle: t.projectFitsSubtitle, description: t.projectFitsDescription },
 		pogne: { type: t.projectPogneType, subtitle: t.projectPogneSubtitle, description: t.projectPogneDescription },
-		hub: { type: t.projectHubType, subtitle: t.projectHubSubtitle, description: t.projectHubDescription },
 	};
 	const sectionRef = useRef<HTMLElement | null>(null);
 
@@ -109,7 +108,7 @@ export function SelectedWork() {
 					const imageSizes = [
 						"(max-width: 599px) calc(100vw - 3rem)",
 						"(max-width: 899px) calc(100vw - 6rem)",
-						p.id === "fitsyou" ? "57vw" : p.id === "pogne" ? "53vw" : p.id === "hub" ? "70vw" : "78vw",
+						p.id === "fitsyou" ? "57vw" : p.id === "pogne" ? "53vw" : "78vw",
 					].join(", ");
 
 					return (

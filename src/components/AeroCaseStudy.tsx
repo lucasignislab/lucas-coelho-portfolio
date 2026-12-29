@@ -229,9 +229,11 @@ export function AeroCaseStudy() {
 									</em>
 								</span>
 							</h1>
-							<p className="aero-case-lead">{en ? "Aero is an independent project management product built with React, TypeScript, Tailwind, and Tiptap. This case documents the strategy, UX/UI, keyboard-first architecture, and design system decisions that connect tasks, documentation, and execution. As a solo project without formal research, these are retrospective learnings and do not include usage metrics." : <>
+							<p className="aero-case-lead">{en ? "Aero is an independent project management product built with React, TypeScript, Tailwind, and Tiptap. I defined the project brief, took the experience through low-, mid-, and high-fidelity exploration in Figma, and implemented the product. This case documents the strategy, UX/UI, keyboard-first architecture, and design system decisions that connect tasks, documentation, and execution. As a solo project without formal research, these are retrospective learnings and do not include usage metrics." : <>
 								O Aero é um produto autoral de gestão de projetos, desenvolvido
-								com React, TypeScript, Tailwind e Tiptap. Este case documenta
+								com React, TypeScript, Tailwind e Tiptap.
+								Eu defini o briefing do projeto, conduzi a exploração no Figma
+								em baixa, média e alta fidelidade e implementei o produto. O case detalha
 								decisões de estratégia, UX/UI, arquitetura keyboard-first e
 								design system que conectam tarefas, documentação e execução.
 								Como o projeto é solo e não teve pesquisa formal, os aprendizados
@@ -282,7 +284,7 @@ export function AeroCaseStudy() {
 				<CaseQuickRead
 					id="aero-summary"
 					locale={locale}
-					intro={en ? "An independent, working product revisited as a retrospective to make the decisions behind its creation explicit." : "Um produto autoral e funcional, reconstruído como estudo retrospectivo para tornar explícitas as decisões que orientaram sua criação."}
+					intro={en ? "An independent, working product I took from a self-defined brief through Figma, implementation, and publication, revisited as a retrospective to make its decisions explicit." : "Um produto autoral e funcional que conduzi de um briefing próprio ao Figma, implementação e publicação — revisitado para tornar explícitas as decisões que orientaram sua criação."}
 					items={[
 						{
 							label: en ? "Challenge" : "Desafio",
@@ -303,6 +305,14 @@ export function AeroCaseStudy() {
 							label: en ? "Limitations" : "Limite declarado",
 							value:
 								en ? "A solo, independent project without formal research; hypotheses and learnings were organized retrospectively." : "Projeto solo e autoral, sem pesquisa formal; hipóteses e aprendizados foram organizados retrospectivamente.",
+						},
+						{
+							label: en ? "Figma and implementation" : "Figma e implementação",
+							value: en ? "I turned the brief into low-fidelity flows and wireframes, mid-fidelity layouts to refine navigation and interaction, and high-fidelity screens to define the visual system and states. I then implemented the product and published a working version." : "Transformei o briefing em fluxos e wireframes de baixa fidelidade, layouts de média fidelidade para refinar navegação e interação e telas de alta fidelidade para definir o sistema visual e seus estados. Depois implementei e publiquei uma versão funcional do produto.",
+						},
+						{
+							label: en ? "Stack and why" : "Stack e escolhas",
+							value: en ? "React organizes the interface into reusable product components; TypeScript makes complex states and data contracts safer; Tailwind keeps responsive styling consistent; Tiptap provides the rich-text editing foundation needed for project documentation." : "React organiza a interface em componentes reutilizáveis; TypeScript torna mais seguros estados e contratos de dados complexos; Tailwind mantém a responsividade consistente; Tiptap oferece a base de edição de texto rico necessária para documentar projetos.",
 						},
 					]}
 				/>

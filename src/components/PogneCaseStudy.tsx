@@ -98,8 +98,8 @@ export function PogneCaseStudy() {
 							<span className="pogne-reveal-mask"><strong className="pogne-hero-line">Pogne</strong></span>
 							<span className="pogne-reveal-mask"><em className="pogne-hero-line">{en ? "× RA Ads · Conversion landing page" : "× RA Ads · Landing Page de Conversão"}</em></span>
 						</h1>
-						<p className="pogne-hero-intro">{en ? "The Pogne × Ratoeira Ads landing page introduces a partnership offer to Método PNG students. It explains access to budget protection and sales tracking, connects both brands, and guides visitors toward the primary action. This case covers website design, UX/UI, and funnel structure; campaign conversion data was not available." : <>
-							A landing page Pogne e Ratoeira Ads apresenta uma oferta de parceria a alunos do Método PNG. A narrativa explica o acesso à proteção de orçamento e ao rastreamento de vendas, conecta as duas marcas e conduz à ação principal. O case mostra decisões de web design, UX/UI e organização do funil, sem dados de conversão da campanha.
+						<p className="pogne-hero-intro">{en ? "The Pogne × Ratoeira Ads landing page introduces a partnership offer to Método PNG students. It explains access to budget protection and sales tracking, connects both brands, and guides visitors toward the primary action. I led the project from the initial brief through Figma, front-end implementation, and launch; campaign conversion data was not available." : <>
+							A landing page Pogne e Ratoeira Ads apresenta uma oferta de parceria a alunos do Método PNG. A narrativa explica o acesso à proteção de orçamento e ao rastreamento de vendas, conecta as duas marcas e conduz à ação principal. Conduzi o projeto do briefing inicial ao design no Figma, implementação front-end e publicação; não havia dados de conversão da campanha.
 						</>}</p>
 					</div>
 
@@ -124,7 +124,7 @@ export function PogneCaseStudy() {
 				<CaseQuickRead
 					id="pogne-summary"
 					locale={locale}
-					intro={en ? "A partnership landing page that turns a technical offer into a clear sequence: audience, promise, mechanism, and action." : "Uma landing page de parceria que traduz uma oferta técnica em uma sequência direta de pertencimento, promessa, mecanismo e ação."}
+					intro={en ? "A partnership landing page that turns a technical offer into a clear sequence: audience, promise, mechanism, and action—carried from the initial brief through launch." : "Uma landing page de parceria que traduz uma oferta técnica em uma sequência direta de pertencimento, promessa, mecanismo e ação — do briefing inicial à publicação."}
 					items={[
 						{
 							label: en ? "Challenge" : "Desafio",
@@ -142,9 +142,17 @@ export function PogneCaseStudy() {
 								en ? "Published landing page with an exclusive offer, sequenced argument, and primary CTA. Campaign conversion data was not available for this case." : "Landing page publicada com oferta exclusiva, argumento sequencial e CTA principal. O case não tem dados de conversão da campanha.",
 						},
 						{
-							label: en ? "Project scope" : "Escopo declarado",
+							label: en ? "My role" : "Minha atuação",
 							value:
-								en ? "Website design, UX/UI, and funnel structure for a partnership aimed at Método PNG students." : "Web design, UX/UI e organização do funil para uma parceria voltada aos alunos do Método PNG.",
+								en ? "I owned the project end to end: client briefing, audience and offer framing, UX/UI, funnel structure, front-end code, responsive validation, and publication." : "Assumi o projeto de ponta a ponta: briefing com o cliente, definição de público e oferta, UX/UI, estrutura do funil, código front-end, validação responsiva e publicação.",
+						},
+						{
+							label: en ? "Figma process" : "Processo no Figma",
+							value: en ? "I mapped the offer and reading flow in low-fidelity wireframes, refined message hierarchy and CTA placement in mid-fidelity, then detailed the final visual system and responsive states in high-fidelity before implementation." : "Mapeei a oferta e o fluxo de leitura em wireframes de baixa fidelidade, refinei a hierarquia da mensagem e a posição do CTA em média fidelidade e detalhei o sistema visual final e os estados responsivos em alta fidelidade antes da implementação.",
+						},
+						{
+							label: en ? "Stack and why" : "Stack e escolhas",
+							value: en ? "The published build uses Next.js and React, with CSS for the visual system. Next.js supports a fast, indexable campaign page; React keeps the message sections and calls to action modular; CSS gives precise control over the responsive hierarchy." : "O build publicado usa Next.js e React, com CSS para o sistema visual. Next.js atende uma página de campanha rápida e indexável; React mantém seções da mensagem e chamadas para ação modulares; CSS dá controle preciso da hierarquia responsiva.",
 						},
 					]}
 				/>

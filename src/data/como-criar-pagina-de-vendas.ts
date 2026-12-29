@@ -349,9 +349,7 @@ export const comoCriarPaginaDeVendas: Article = {
 		{
 			type: "paragraph",
 			content: [
-				"Se quiser ver como isso se materializa num projeto de produto digital, o ",
-				{ text: "case do Ratoeira Hub", href: "/projetos/ratoeira-hub/" },
-				" mostra como projetei páginas e fluxos de conversão para um público que vive de anúncio e mede tudo em centavos por clique. E o ",
+				"O ",
 				{ text: "case do Aero", href: "/projetos/aero/" },
 				" mostra o padrão de cuidado de interface que levo para qualquer tela, inclusive páginas de venda.",
 			],

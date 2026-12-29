@@ -47,16 +47,4 @@ export const projects: Project[] = [
 		description:
 			"Experiência de campanha para organizar uma oferta de alto valor em uma narrativa direta e orientada à conversão.",
 	},
-	{
-		id: "hub",
-		name: "Hub Ratoeira",
-		subtitle: "Design — UX/UI — Desenvolvimento",
-		type: "Institucional / Adtech",
-		year: "2026",
-		url: "https://hub.ratoeiraadsoficial.com.br",
-		caseUrl: "/projetos/ratoeira-hub",
-		image: "/lovable-uploads/ratoeirahub.webp",
-		description:
-			"Design, desenvolvimento e publicação do site institucional que apresenta um ecossistema de tracking server-side, proteção antifraude e landing pages para anunciantes.",
-	},
 ];

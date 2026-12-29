@@ -188,10 +188,10 @@ export function ServicePage({ pathname }: { pathname: string }) {
 								/>
 								<div>
 								<p className="font-mono text-xs uppercase tracking-[0.15em] text-bone/70">
-									{project.year} <span aria-hidden="true">·</span> {locale === "en" ? ({ fitsyou: t.projectFitsType, hub: t.projectHubType, pogne: t.projectPogneType, aero: t.projectAeroType }[project.id] ?? project.type) : project.type}
+									{project.year} <span aria-hidden="true">·</span> {locale === "en" ? ({ fitsyou: t.projectFitsType, pogne: t.projectPogneType, aero: t.projectAeroType }[project.id] ?? project.type) : project.type}
 									</p>
 									<h3 className="mt-2 font-display text-3xl group-hover:text-ember">{project.name}</h3>
-									<p className="mt-2 leading-relaxed text-bone/70">{locale === "en" ? ({ fitsyou: t.projectFitsDescription, hub: t.projectHubDescription, pogne: t.projectPogneDescription, aero: t.projectAeroDescription }[project.id] ?? project.description) : project.description}</p>
+									<p className="mt-2 leading-relaxed text-bone/70">{locale === "en" ? ({ fitsyou: t.projectFitsDescription, pogne: t.projectPogneDescription, aero: t.projectAeroDescription }[project.id] ?? project.description) : project.description}</p>
 								<span className="mt-4 inline-block font-mono text-xs uppercase tracking-[0.12em] text-bone link-underline">
 										{t.projectVisit} <span aria-hidden="true">↗</span>
 									</span>

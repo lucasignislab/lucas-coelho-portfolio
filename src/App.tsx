@@ -44,7 +44,6 @@ export interface BlogComponents {
 export interface CaseComponents {
 	Aero: ComponentType;
 	FitsYou: ComponentType;
-	RatoeiraHub: ComponentType;
 	Pogne: ComponentType;
 }
 
@@ -57,11 +56,6 @@ const lazyCases: CaseComponents = {
 	FitsYou: lazy(() =>
 		import("@/components/FitsYouCaseStudy").then(module => ({
 			default: module.FitsYouCaseStudy,
-		}))
-	),
-	RatoeiraHub: lazy(() =>
-		import("@/components/RatoeiraHubCaseStudy").then(module => ({
-			default: module.RatoeiraHubCaseStudy,
 		}))
 	),
 	Pogne: lazy(() =>
@@ -262,18 +256,6 @@ function AppRoutes({
 				<WhatsAppButton />
 				<Suspense fallback={null}>
 					<Cases.FitsYou />
-				</Suspense>
-			</ErrorBoundary>
-		);
-	}
-
-	if (pathname === "/projetos/ratoeira-hub") {
-		return (
-			<ErrorBoundary>
-				<Seo pathname={pathname} />
-				<WhatsAppButton />
-				<Suspense fallback={null}>
-					<Cases.RatoeiraHub />
 				</Suspense>
 			</ErrorBoundary>
 		);

@@ -2,7 +2,6 @@ import { renderToString } from "react-dom/server";
 import App, { type BlogComponents, type CaseComponents } from "./App";
 import { AeroCaseStudy } from "./components/AeroCaseStudy";
 import { FitsYouCaseStudy } from "./components/FitsYouCaseStudy";
-import { RatoeiraHubCaseStudy } from "./components/RatoeiraHubCaseStudy";
 import { PogneCaseStudy } from "./components/PogneCaseStudy";
 import { BlogIndex } from "./components/BlogIndex";
 import { BlogArticle } from "./components/BlogArticle";
@@ -15,7 +14,6 @@ import { SitesCampinasPage } from "./components/SitesCampinasPage";
 const ssrCases: CaseComponents = {
 	Aero: AeroCaseStudy,
 	FitsYou: FitsYouCaseStudy,
-	RatoeiraHub: RatoeiraHubCaseStudy,
 	Pogne: PogneCaseStudy,
 };
 

@@ -153,11 +153,13 @@ export function FitsYouCaseStudy() {
 								</span>
 							</h1>
 							<p>
-							{en ? "The Fits You Studio website, based in Barão Geraldo, Campinas, brings together cross-training and Pilates without reducing the brand to intensity or wellness. Its structure organizes classes, location, schedules, and contact details so visitors can understand the studio and find useful information before visiting." : <>O site institucional do Fits You Studio, em Barão Geraldo,
+							{en ? "The Fits You Studio website, based in Barão Geraldo, Campinas, brings together cross-training and Pilates without reducing the brand to intensity or wellness. Its structure organizes classes, location, schedules, and contact details so visitors can understand the studio and find useful information before visiting. I led the project from the first client briefing through Figma design, front-end implementation, and launch." : <>O site institucional do Fits You Studio, em Barão Geraldo,
 								Campinas, apresenta modalidades de cross training e Pilates sem
 								reduzir a marca a intensidade ou bem-estar. A estrutura organiza
 								modalidades, localização, horários e contato para que visitantes
-								entendam o espaço e encontrem informações úteis antes da visita.</>}
+								entendam o espaço e encontrem informações úteis antes da visita.
+								Conduzi o projeto do briefing inicial no cliente ao design no Figma,
+								à implementação front-end e à publicação.</>}
 							</p>
 						</div>
 
@@ -212,7 +214,7 @@ export function FitsYouCaseStudy() {
 				<CaseQuickRead
 					id="fits-summary"
 					locale={locale}
-					intro={en ? "A business website that brings together practices of different intensities without fragmenting the studio’s identity." : "Uma experiência institucional que organiza modalidades de intensidades diferentes sem fragmentar a percepção do studio."}
+					intro={en ? "A business website that brings together practices of different intensities without fragmenting the studio’s identity, carried from the initial brief through design and launch." : "Uma experiência institucional que organiza modalidades de intensidades diferentes sem fragmentar a percepção do studio — conduzida do briefing à publicação."}
 					items={[
 						{
 							label: en ? "Challenge" : "Desafio",
@@ -229,9 +231,17 @@ export function FitsYouCaseStudy() {
 								en ? "Published website with class information, team, schedules, location, and contact details. The figures shown belong to the studio and do not measure design-project outcomes." : "Site publicado com modalidades, equipe, horários, localização e contato. Os indicadores exibidos pertencem ao studio e não medem resultados do projeto de design.",
 						},
 						{
-							label: en ? "Project scope" : "Escopo declarado",
+							label: en ? "My role" : "Minha atuação",
 							value:
-								en ? "Website design, UX/UI, and content structure for a local studio in Barão Geraldo, Campinas, Brazil." : "Web design, UX/UI e estrutura de conteúdo para um studio local em Barão Geraldo, Campinas.",
+								en ? "I owned the project end to end: client briefing, content and navigation structure, UX/UI, front-end code, responsive checks, and publication." : "Assumi o projeto de ponta a ponta: briefing com o cliente, estrutura de conteúdo e navegação, UX/UI, código front-end, validação responsiva e publicação.",
+						},
+						{
+							label: en ? "Figma process" : "Processo no Figma",
+							value: en ? "I moved from low-fidelity wireframes to map routes and content, to mid-fidelity layouts to refine hierarchy, and high-fidelity screens to detail the visual system and interactions before implementation." : "Parti de wireframes de baixa fidelidade para mapear rotas e conteúdo, avancei para média fidelidade para refinar a hierarquia e finalizei em alta fidelidade para detalhar o sistema visual e as interações antes de implementar.",
+						},
+						{
+							label: en ? "Stack and why" : "Stack e escolhas",
+							value: en ? "Next.js and React structure reusable sections and routes; TypeScript makes component and content contracts more reliable; Tailwind CSS keeps responsive styling consistent. Framer Motion supports focused transitions without making the content depend on animation." : "Next.js e React organizam rotas e seções reutilizáveis; TypeScript torna mais confiáveis os contratos entre componentes e conteúdo; Tailwind CSS mantém a responsividade consistente. Framer Motion dá suporte a transições pontuais sem fazer o conteúdo depender da animação.",
 						},
 					]}
 				/>
