@@ -45,6 +45,7 @@ export interface CaseComponents {
 	Aero: ComponentType;
 	FitsYou: ComponentType;
 	Pogne: ComponentType;
+	SacredModernism: ComponentType;
 }
 
 const lazyCases: CaseComponents = {
@@ -61,6 +62,11 @@ const lazyCases: CaseComponents = {
 	Pogne: lazy(() =>
 		import("@/components/PogneCaseStudy").then(module => ({
 			default: module.PogneCaseStudy,
+		}))
+	),
+	SacredModernism: lazy(() =>
+		import("@/components/SacredModernismCaseStudy").then(module => ({
+			default: module.SacredModernismCaseStudy,
 		}))
 	),
 };
@@ -268,6 +274,18 @@ function AppRoutes({
 				<WhatsAppButton />
 				<Suspense fallback={null}>
 					<Cases.Pogne />
+				</Suspense>
+			</ErrorBoundary>
+		);
+	}
+
+	if (pathname === "/projetos/sacred-modernism") {
+		return (
+			<ErrorBoundary>
+				<Seo pathname={pathname} />
+				<WhatsAppButton />
+				<Suspense fallback={null}>
+					<Cases.SacredModernism />
 				</Suspense>
 			</ErrorBoundary>
 		);

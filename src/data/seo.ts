@@ -323,6 +323,25 @@ export const seoPages: Record<string, SeoPage> = {
 			["Conversion design", "Landing page", "Web design", "UX/UI"]
 		),
 	},
+	"/projetos/sacred-modernism": {
+		path: "/projetos/sacred-modernism",
+		title: "Sacred Modernism — Design System & Tokens | Lucas Coelho",
+		description:
+			"Case de Design System multi-tema em OKLCH: 8 famílias de cor, tokens semânticos, matriz WCAG, tipografia editorial e playground interativo.",
+		image: "/lovable-uploads/sacred-modernism.webp",
+		imageAlt: "Prancha do design system Sacred Modernism",
+		imageWidth: 1344,
+		imageHeight: 756,
+		ogType: "article",
+		schema: caseSchema(
+			"Sacred Modernism — Design System & Tokens",
+			"Arquitetura de tokens em duas camadas com OKLCH, matriz de contraste WCAG e componentes React documentados.",
+			"/projetos/sacred-modernism",
+			"/lovable-uploads/sacred-modernism.webp",
+			"2026",
+			["Design System", "Design Tokens", "UX/UI", "Acessibilidade"]
+		),
+	},
 };
 
 export function getSeoPage(pathname: string): SeoPage {

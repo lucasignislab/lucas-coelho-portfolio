@@ -45,7 +45,7 @@ Lucas aproxima estratégia, organização da mensagem, identidade, interface e d
 - Produtos digitais e interfaces UX/UI.
 - Design systems.
 - Desenvolvimento de experiências digitais.
-- Cases internos disponíveis nas rotas do Aero Project Manager, Fits You Studio e Pogne · Ratoeira Ads.
+- Cases internos disponíveis nas rotas do Aero Project Manager, Fits You Studio, Pogne · Ratoeira Ads e Sacred Modernism (Design System).
 - Formulário de contato hospedado pelo Netlify, com campos para tipo de projeto e faixa de investimento.
 - O site é uma aplicação React com TypeScript e Vite.
 - A experiência usa animações e interações, mas deve continuar funcional para pessoas que preferem movimento reduzido.
@@ -62,10 +62,11 @@ Lucas aproxima estratégia, organização da mensagem, identidade, interface e d
 
 ## Evidence on Hand
 
-- Três cases publicados no projeto:
+- Quatro cases publicados no projeto:
   - Aero Project Manager: `src/components/AeroCaseStudy.tsx`
   - Fits You Studio: `src/components/FitsYouCaseStudy.tsx`
   - Pogne · Ratoeira Ads: `src/components/PogneCaseStudy.tsx`
+  - Sacred Modernism · Design System: `src/components/SacredModernismCaseStudy.tsx`
 - Projetos, descrições, anos e links externos registrados em `src/data/projects.ts`.
 - Retrato profissional e imagens dos projetos disponíveis em `public/`.
 - Perfis profissionais no LinkedIn, Behance e GitHub registrados em `src/data/site.ts`.

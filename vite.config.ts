@@ -18,6 +18,7 @@ const englishCaseSeo: Record<string, { title: string; description: string }> = {
 	"/projetos/aero": { title: "Aero — Product design for project management SaaS", description: "An independent product design case study covering a keyboard-first project management product, its interface, and design system." },
 	"/projetos/fits-you": { title: "Fits You Studio — Website design and development", description: "Website design, UX/UI, development, and launch for a cross-training and Pilates studio in Campinas, Brazil." },
 	"/projetos/pogne": { title: "Pogne × Ratoeira Ads — Conversion landing page", description: "A partnership landing page case study focused on offer clarity, message hierarchy, UX/UI, and funnel structure." },
+	"/projetos/sacred-modernism": { title: "Sacred Modernism — Design System & Tokens", description: "A multi-theme OKLCH design system case study covering semantic tokens, WCAG contrast, editorial typography, and live interactive components." },
 };
 
 function getEnglishSeoPage(page: SeoPage): SeoPage {

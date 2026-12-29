@@ -3,6 +3,7 @@ import App, { type BlogComponents, type CaseComponents } from "./App";
 import { AeroCaseStudy } from "./components/AeroCaseStudy";
 import { FitsYouCaseStudy } from "./components/FitsYouCaseStudy";
 import { PogneCaseStudy } from "./components/PogneCaseStudy";
+import { SacredModernismCaseStudy } from "./components/SacredModernismCaseStudy";
 import { BlogIndex } from "./components/BlogIndex";
 import { BlogArticle } from "./components/BlogArticle";
 import { PrivacyPolicy } from "./components/PrivacyPolicy";
@@ -15,6 +16,7 @@ const ssrCases: CaseComponents = {
 	Aero: AeroCaseStudy,
 	FitsYou: FitsYouCaseStudy,
 	Pogne: PogneCaseStudy,
+	SacredModernism: SacredModernismCaseStudy,
 };
 
 const ssrBlog: BlogComponents = {
