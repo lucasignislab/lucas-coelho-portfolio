@@ -1,7 +1,7 @@
 export const credibilityItems = [
-	{ value: "2017", label: "Atuando com design desde" },
-	{ value: "Brasil", label: "Campinas · projetos remotos" },
-	{ value: "Web + Produto", label: "Da estratégia à interface" },
+	{ value: "2017", label: "Design desde" },
+	{ value: "4", label: "Cases publicados" },
+	{ value: "UX/UI + Front-end", label: "Da estratégia à publicação" },
 ];
 
 export const contactEmail = "lucascoelho.cps@gmail.com";

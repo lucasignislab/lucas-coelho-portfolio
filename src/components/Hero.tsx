@@ -17,7 +17,7 @@ import { useTranslations } from "@/i18n/useTranslations";
  */
 export function Hero() {
 	const t = useTranslations();
-	const credibilityLabels = [t.credibilityDesign, t.credibilityRemote, t.credibilityDelivery];
+	const credibilityLabels = [t.credibilityDesign, t.credibilityCases, t.credibilityDelivery];
 	const baseline1 = useSplitText<HTMLSpanElement>({ mode: "chars" });
 	const baseline2 = useSplitText<HTMLSpanElement>({ mode: "chars" });
 	const titleLine1Ref = useRef<HTMLSpanElement | null>(null);
@@ -39,15 +39,15 @@ export function Hero() {
 		if (titleLine1Ref.current) {
 			gsap.fromTo(
 				titleLine1Ref.current,
-				{ y: 50, opacity: 0 },
-				{ y: 0, opacity: 1, duration: 1, delay: 0.2, ease: "power3.out" }
+				{ y: 24 },
+				{ y: 0, duration: 0.7, ease: "power3.out" }
 			);
 		}
 		if (titleLine2Ref.current) {
 			gsap.fromTo(
 				titleLine2Ref.current,
-				{ y: 50, opacity: 0 },
-				{ y: 0, opacity: 1, duration: 1, delay: 0.45, ease: "power3.out" }
+				{ y: 24 },
+				{ y: 0, duration: 0.7, delay: 0.12, ease: "power3.out" }
 			);
 		}
 
@@ -58,7 +58,7 @@ export function Hero() {
 	}, [baseline1, baseline2]);
 
 	return (
-		<section id="top" className="section min-h-screen flex flex-col pt-32 md:pt-40 overflow-visible">
+		<section id="top" className="section min-h-screen flex flex-col pt-28 md:pt-36 overflow-visible">
 			{/* Top row: eyebrow (left) + bio paragraph (right) */}
 			<div className="grid grid-cols-1 lg:grid-cols-12 gap-x-8 gap-y-10 items-start">
 				<div className="lg:col-span-4 flex flex-col gap-2">
@@ -94,18 +94,28 @@ export function Hero() {
 				</h1>
 			</div>
 
-			<div className="mt-12 md:mt-16 flex flex-col gap-10">
-				<div className="flex flex-wrap gap-3">
-					<a href="#work" className="btn-primary">
-					{t.heroViewWork} <span aria-hidden>↓</span>
+			<div className="mt-10 md:mt-14 flex flex-col gap-8">
+				<div className="flex flex-wrap items-center gap-x-8 gap-y-4">
+					<a href="#contact-project" className="btn-primary">
+						{t.heroHire} <span aria-hidden>→</span>
 					</a>
-					<a href="#contact-project" className="btn-ghost">
-					{t.heroHire}
+					<a
+						href="#work"
+						className="font-mono text-xs uppercase tracking-[0.2em] text-bone link-underline"
+					>
+						{t.heroViewWork} <span aria-hidden>↓</span>
 					</a>
-					<a href="#contact-opportunity" className="btn-ghost">
-					{t.heroOpportunity}
+					<a
+						href="#contact-opportunity"
+						className="font-mono text-xs uppercase tracking-[0.2em] text-bone/70 link-underline"
+					>
+						{t.heroOpportunity}
 					</a>
 				</div>
+
+				<p className="max-w-2xl text-sm leading-relaxed text-bone/70 md:text-base">
+					{t.heroProof}
+				</p>
 
 				<dl className="credibility-grid">
 					{credibilityItems.map((item, index) => (
