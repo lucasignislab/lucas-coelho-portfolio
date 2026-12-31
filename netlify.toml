@@ -8,6 +8,80 @@
   # Versão do Node compatível com Vite 6 / React 18
   NODE_VERSION = "20"
 
+# Slugs antigos ou compartilhados dos cases e serviços apontam para as
+# rotas canônicas atuais, em vez de caírem na página 404.
+[[redirects]]
+  from = "/projetos/aero-design-system"
+  to = "/projetos/aero/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/projetos/aero-design-system/*"
+  to = "/projetos/aero/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/projetos/fits-you-studio"
+  to = "/projetos/fits-you/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/projetos/fits-you-studio/*"
+  to = "/projetos/fits-you/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/servicos/landing-pages-campinas"
+  to = "/servicos/sites-landing-pages/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/servicos/landing-pages-campinas/*"
+  to = "/servicos/sites-landing-pages/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/projetos/aero-design-system"
+  to = "/en/projetos/aero/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/projetos/aero-design-system/*"
+  to = "/en/projetos/aero/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/projetos/fits-you-studio"
+  to = "/en/projetos/fits-you/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/projetos/fits-you-studio/*"
+  to = "/en/projetos/fits-you/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/servicos/landing-pages-campinas"
+  to = "/en/servicos/sites-landing-pages/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/servicos/landing-pages-campinas/*"
+  to = "/en/servicos/sites-landing-pages/"
+  status = 301
+  force = true
+
 # Permite que a aplicação resolva rotas inglesas ainda não pré-renderizadas.
 [[redirects]]
   from = "/en"
